@@ -100,6 +100,7 @@ _____________________________________________________
 | Bellingcat Toolkit              | [https://bellingcat.gitbook.io/toolkit](https://bellingcat.gitbook.io/toolkit)                                | Toolkit       |
 | Tools & Resources Database      | [https://start.me/p/7k6gwv/osint-tools](https://start.me/p/7k6gwv/osint-tools)                                | Database      |
 | Epios                           | [https://epieos.com/](https://epieos.com/)                                                                    | Tool          |
+| UserSearch                     | [https://usersearch.com/](https://usersearch.com/) | Tool |
 | Have I Been Pwned               | [https://haveibeenpwned.com/](https://haveibeenpwned.com/)                                                    | Tool          |
 | Holele (Email to Registered Accounts) | [https://github.com/megadose/holehe](https://github.com/megadose/holehe)                                  | Tool          |
 | Whatsmyname (Search by username)| [https://whatsmyname.app/](https://whatsmyname.app/)                                                          | Tool          |
@@ -119,6 +120,8 @@ _____________________________________________________
 | Google Earth Pro                | [https://www.google.com/earth/about/](https://www.google.com/earth/about/versions/#download-pro) | Software |
 | Stolen Camera Finder            | [https://www.stolencamerafinder.com/](https://www.stolencamerafinder.com/)                                    | Tool          |
 | Depix (Recover text from pixelized img) | [https://github.com/spipm/Depix](https://github.com/spipm/Depix)                            | Tool          |
+
+**UserSearch:** Professional username, email and phone research across public and premium data in one platform. Some username searches need no account; full access requires an approved professional account (18+), and premium data is paid.
 
 
 
